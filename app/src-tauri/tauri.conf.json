@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "InclusiveDesignTool",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "identifier": "org.inclusivedesign.tool",
   "build": {
     "beforeBuildCommand": "npm run build",
@@ -25,7 +25,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEE0ODZDMzI2QzhCMUFBNTKUldSU3JySElKc09HcE9FMVJDZkMwUDFjMTFnbGJmTCtwbFFwaDJZVGJNZm9YS0pkcGtRd1BmWTkK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDVGRjBERkE3MkM0Qzk3QjUKUldTMWwwd3NwOS93WHlkWlMyREJrVXNydjRuRC9zYkZrRFVpanBGMXgwcFJ5WFUraGcxQVdSK1kK",
       "endpoints": [
         "https://releases.inclusivedesign.org/desktop/latest.json"
       ],
@@ -36,11 +36,15 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "createUpdaterArtifacts": true,
     "fileAssociations": [
       {
-        "ext": ["inclb"],
+        "ext": [
+          "inclb"
+        ],
         "name": "Inclusive Boundary Document",
         "description": "包容性边界文档（JSON 内容，双击在本应用打开）",
         "role": "Editor"
@@ -48,10 +52,18 @@
     ],
     "windows": {
       "nsis": {
-        "languages": ["SimpChinese", "English"],
+        "languages": [
+          "SimpChinese",
+          "English"
+        ],
         "installMode": "currentUser"
       }
     },
-    "icon": ["icons/icon.ico", "icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png"]
+    "icon": [
+      "icons/icon.ico",
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png"
+    ]
   }
 }
