@@ -75,6 +75,10 @@ python schema/validate.py        # schema 校验 + 跨表引用完整性
 python schema/audit_links.py     # 全部双链可解析
 ```
 
+## 下载桌面应用
+
+安装包发布于 [GitHub Releases](https://github.com/zokindesign/neo-idt/releases/latest)——**macOS**（Apple Silicon 与 Intel 双架构 `.dmg`）与 **Windows**（安装版 `.exe` + 便携版 `.zip`）。macOS 包暂未签名：首次打开请右键 → **打开**（绕过 Gatekeeper）。桌面应用与 Web 应用内置同一版本化数据包。
+
 ## 参与贡献
 
 见 [CONTRIBUTING.md](./CONTRIBUTING.md)。主要贡献面是**指南卡**与**案例卡**；注册表变更请先开 issue。每条标准引用必须可核验（条款号 + 官方 URL）——不可核验的内容会被拒收。

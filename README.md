@@ -77,6 +77,10 @@ python schema/validate.py        # schemas + cross-registry referential integrit
 python schema/audit_links.py     # all wiki links resolve
 ```
 
+## Download the desktop app
+
+Installers are published on [GitHub Releases](https://github.com/zokindesign/neo-idt/releases/latest) — **macOS** (Apple Silicon & Intel `.dmg`) and **Windows** (installer `.exe` + portable `.zip`). macOS builds are currently unsigned: right-click the app → **Open** on first launch (Gatekeeper). The desktop app ships the same versioned data pack as the web app.
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md). The main contribution surfaces are **guide cards** and **case cards**; registry changes go through an issue first. Every standard reference must be verifiable (clause number + official URL) — unverified content is rejected.
