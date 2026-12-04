@@ -4,7 +4,7 @@ Tags: accessibility, inclusive design, design tools, wcag, audit
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,11 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 MariaDB ≥ 10.2（表达式 DEFAULT 语法）或 MySQL ≥ 8.0，InnoDB 引擎。已在 MariaDB 11.8 实测（15 项对抗性测试全绿：不可篡改触发器/版本快照/FK 级联/JSON 校验）。
 
 == Changelog ==
+
+= 0.2.1 =
+* 知识库对齐数据包 fc24b45bf1b8（B1 批次：新增 4 因素；来源/单位/局限英文字段修复）
+* 前端资产随 0.2.1 应用重建（跨语言切换、审计与来源面板修复）
+* 插件版本号与桌面应用 0.2.1 对齐
 
 = 0.1.0 =
 * 四阶段工作流 MVP（探究/定义/建构跳转 wiki/测试）

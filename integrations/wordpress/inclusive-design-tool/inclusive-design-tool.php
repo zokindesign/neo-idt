@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Inclusive Design Tool
  * Description: 包容性设计因素决策系统 —— 从"不知道要考虑什么"到"可审计的包容性边界承诺"。四阶段工作流（探究/定义/建构/测试）+ 多人协作 + 审计日志。
- * Version: 0.1.0
+ * Version: 0.2.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: InclusiveDesign Project
@@ -14,7 +14,7 @@
 // 直接访问防护
 if (!defined('ABSPATH')) { exit; }
 
-define('INCL_TOOL_VERSION', '0.1.0');
+define('INCL_TOOL_VERSION', '0.2.1');
 define('INCL_TOOL_FILE', __FILE__);
 define('INCL_TOOL_DIR', plugin_dir_path(__FILE__));
 define('INCL_TOOL_URL', plugin_dir_url(__FILE__));
