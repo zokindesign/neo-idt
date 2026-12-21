@@ -15,30 +15,30 @@
   },
   "dependencies": {
     "@primevue/themes": "^4.5.4",
-    "@supabase/supabase-js": "^2.118.0",
-    "@tauri-apps/api": "^2.12.4",
-    "@tauri-apps/plugin-dialog": "^2.8.3",
-    "@tauri-apps/plugin-fs": "^2.7.1",
+    "@supabase/supabase-js": "^2.120.1",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-fs": "^2.8.0",
     "@tauri-apps/plugin-process": "^2.4.0",
-    "@tauri-apps/plugin-updater": "^2.14.0",
+    "@tauri-apps/plugin-updater": "^2.14.1",
     "@types/js-yaml": "^4.0.9",
-    "dexie": "^4.4.6",
-    "js-yaml": "^5.5.0",
-    "pinia": "^4.1.0",
+    "dexie": "^4.4.7",
+    "js-yaml": "^5.6.0",
+    "pinia": "^4.1.1",
     "primevue": "^4.5.5",
-    "vue": "^3.5.44",
+    "vue": "^3.5.47",
     "vue-i18n": "^9.14.5"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.4",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "^24.19.2",
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
-    "axe-core": "^4.14.0",
+    "axe-core": "^4.14.1",
     "typescript": "~6.0.3",
-    "vite": "^8.3.4",
+    "vite": "^8.4.4",
     "vitest": "^3.2.4",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.4.3"
   }
 }
 
