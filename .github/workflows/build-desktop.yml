@@ -49,7 +49,7 @@ jobs:
         shell: bash
         run: printf '%s' "$SIGNING_KEY" | tr -d '\r' > "$RUNNER_TEMP/updater.key"
 
-      - uses: tauri-apps/tauri-action@v0
+      - uses: tauri-apps/tauri-action@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ env.SIGNING_KEY != '' && format('{0}/updater.key', runner.temp) || secrets.TAURI_SIGNING_PRIVATE_KEY }}
