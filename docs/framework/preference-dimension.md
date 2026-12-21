@@ -5,7 +5,7 @@
 **版本**：v1.1  
 **状态**：🟢 归档（抽象维度已内化到因素卡片，规则已合并至统一注册表）  
 **记录时间**：2026-10-07  
-**关联文档**：`docs/framework/framework-v3.md`、`registry/rules.yaml`、`registry/factors.yaml`、`knowledge/01_Factors/WHICH-F-*.md`
+**关联文档**：`docs/framework/framework-v3.md`、`registry/rules.yaml`、`registry/factors.yaml`、`knowledge/factors/WHICH-F-*.md`
 
 > **注意**：本文档定义的 9 个抽象偏好维度已内化到各 WHICH 维度因素卡片的 `abstract_dimensions` 字段。原文档中的语义前缀 ID（如 `COG-PREF-001`）已废弃，改用纯序号 ID（如 `WHICH-F-001`）。规则引用已迁移至 `registry/rules.yaml` 统一注册表。本文档保留作为历史参考与跨领域映射设计依据。
 
@@ -36,7 +36,7 @@
 | 时间投入模式 | WHICH-F-009 | 通知偏好 | 即时打断 ↔ 批量汇总 |
 | 时间投入模式 | — | （任务维度的完成方式偏好 WHAT-F-006） | 一次性 ↔ 分次 |
 
-> 完整的光谱描述、设计响应、跨领域映射、子类型示例、交互规则请查阅各因素卡片（`knowledge/01_Factors/WHICH-F-*.md`）。
+> 完整的光谱描述、设计响应、跨领域映射、子类型示例、交互规则请查阅各因素卡片（`knowledge/factors/WHICH-F-*.md`）。
 
 ---
 

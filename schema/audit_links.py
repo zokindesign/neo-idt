@@ -36,6 +36,6 @@ else:
 
 # 3. case 卡文件名中的标题截断检查（[:20] 截断产生的怪名）
 print("\n=== 案例卡文件名（检查 [:20] 截断） ===")
-for f in sorted((VAULT / "05_Cases").glob("*.md")):
+for f in sorted((VAULT / "cases").glob("*.md")):
     print(f"  {f.name}")
 

@@ -1,4 +1,4 @@
-# 因素注册表 - 61 项（54 因素 + 7 合规基线）
+# 因素注册表（能力 + 合规基线）——条目数以 `python schema/validate.py` 输出为准，勿在注释中维护
 # 版本: v3.0
 # 维度顺序: WHO(14) / WHERE(7) / WHEN(6) / WHAT(6) / WHICH(9) / WHY(5) / HOW(7) / RUL(7)
 # 命名规范: id=维度前缀-F-三位序号; slug=kebab-case 英文短语; name/name_en=中英双语
@@ -10,7 +10,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-001-physical-ability.md"
+  source_file: "knowledge/factors/WHO-F-001-physical-ability.md"
   status: draft
   split_candidate: true
   merge_candidate: false
@@ -24,7 +24,7 @@
   dimension: WHO
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHO-F-002-demographics.md"
+  source_file: "knowledge/factors/WHO-F-002-demographics.md"
   status: draft
 
 - id: WHO-F-003
@@ -34,7 +34,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-003-health-status.md"
+  source_file: "knowledge/factors/WHO-F-003-health-status.md"
   status: draft
 
 - id: WHO-F-004
@@ -44,7 +44,7 @@
   dimension: WHO
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHO-F-004-learning-style.md"
+  source_file: "knowledge/factors/WHO-F-004-learning-style.md"
   status: draft
 
 - id: WHO-F-005
@@ -54,7 +54,7 @@
   dimension: WHO
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHO-F-005-emotion-motivation.md"
+  source_file: "knowledge/factors/WHO-F-005-emotion-motivation.md"
   status: draft
 
 - id: WHO-F-006
@@ -64,7 +64,7 @@
   dimension: WHO
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHO-F-006-sensory-preference.md"
+  source_file: "knowledge/factors/WHO-F-006-sensory-preference.md"
   status: draft
 
 - id: WHO-F-007
@@ -74,7 +74,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-007-technical-literacy.md"
+  source_file: "knowledge/factors/WHO-F-007-technical-literacy.md"
   status: draft
 
 - id: WHO-F-008
@@ -84,7 +84,7 @@
   dimension: WHO
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHO-F-008-cultural-background.md"
+  source_file: "knowledge/factors/WHO-F-008-cultural-background.md"
   status: draft
 
 - id: WHO-F-009
@@ -94,7 +94,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-009-neurodiversity.md"
+  source_file: "knowledge/factors/WHO-F-009-neurodiversity.md"
   status: draft
 
 - id: WHO-F-010
@@ -104,7 +104,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-010-cognitive-traits.md"
+  source_file: "knowledge/factors/WHO-F-010-cognitive-traits.md"
   status: draft
   # 注: 原文件名"认知特情"为错别字，已修正为"认知特征"
 
@@ -115,7 +115,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-011-language.md"
+  source_file: "knowledge/factors/WHO-F-011-language.md"
   status: draft
 
 - id: WHO-F-012
@@ -125,7 +125,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-012-literacy.md"
+  source_file: "knowledge/factors/WHO-F-012-literacy.md"
   status: draft
 
 - id: WHO-F-013
@@ -135,7 +135,7 @@
   dimension: WHO
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHO-F-013-body-size-ergonomics.md"
+  source_file: "knowledge/factors/WHO-F-013-body-size-ergonomics.md"
   status: draft
 
 - id: WHO-F-014
@@ -145,7 +145,7 @@
   dimension: WHO
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHO-F-014-privacy-security-concerns.md"
+  source_file: "knowledge/factors/WHO-F-014-privacy-security-concerns.md"
   status: draft
 
 # === WHERE 环境维度 (7) ===
@@ -156,7 +156,7 @@
   dimension: WHERE
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-001-physical-environment.md"
+  source_file: "knowledge/factors/WHERE-F-001-physical-environment.md"
   status: draft
 
 - id: WHERE-F-002
@@ -166,7 +166,7 @@
   dimension: WHERE
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-002-social-environment.md"
+  source_file: "knowledge/factors/WHERE-F-002-social-environment.md"
   status: draft
 
 - id: WHERE-F-003
@@ -176,7 +176,7 @@
   dimension: WHERE
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHERE-F-003-spatial-accessibility.md"
+  source_file: "knowledge/factors/WHERE-F-003-spatial-accessibility.md"
   status: draft
 
 - id: WHERE-F-004
@@ -186,7 +186,7 @@
   dimension: WHERE
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHERE-F-004-resource-availability.md"
+  source_file: "knowledge/factors/WHERE-F-004-resource-availability.md"
   status: draft
 
 - id: WHERE-F-005
@@ -196,7 +196,7 @@
   dimension: WHERE
   type: constraint
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-005-economic-environment.md"
+  source_file: "knowledge/factors/WHERE-F-005-economic-environment.md"
   status: draft
   ownership_review: true  # 疑似 WHERE/WHY 双重归属，WP-B 裁决
 
@@ -207,7 +207,7 @@
   dimension: WHERE
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHERE-F-006-emergency-response.md"
+  source_file: "knowledge/factors/WHERE-F-006-emergency-response.md"
   status: draft
 
 - id: WHERE-F-007
@@ -217,7 +217,7 @@
   dimension: WHERE
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-007-usage-context.md"
+  source_file: "knowledge/factors/WHERE-F-007-usage-context.md"
   status: draft
 
 # === WHEN 时间维度 (6) ===
@@ -228,7 +228,7 @@
   dimension: WHEN
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHEN-F-001-usage-time-period.md"
+  source_file: "knowledge/factors/WHEN-F-001-usage-time-period.md"
   status: draft
 
 - id: WHEN-F-002
@@ -238,7 +238,7 @@
   dimension: WHEN
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHEN-F-002-usage-frequency.md"
+  source_file: "knowledge/factors/WHEN-F-002-usage-frequency.md"
   status: draft
 
 - id: WHEN-F-003
@@ -248,7 +248,7 @@
   dimension: WHEN
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHEN-F-003-seasonality.md"
+  source_file: "knowledge/factors/WHEN-F-003-seasonality.md"
   status: draft
 
 - id: WHEN-F-004
@@ -258,7 +258,7 @@
   dimension: WHEN
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHEN-F-004-time-pressure.md"
+  source_file: "knowledge/factors/WHEN-F-004-time-pressure.md"
   status: draft
 
 - id: WHEN-F-005
@@ -268,7 +268,7 @@
   dimension: WHEN
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHEN-F-005-time-availability.md"
+  source_file: "knowledge/factors/WHEN-F-005-time-availability.md"
   status: draft
 
 - id: WHEN-F-006
@@ -278,7 +278,7 @@
   dimension: WHEN
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHEN-F-006-fatigue-level.md"
+  source_file: "knowledge/factors/WHEN-F-006-fatigue-level.md"
   status: draft
 
 # === WHAT 任务维度 (6) ===
@@ -289,7 +289,7 @@
   dimension: WHAT
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHAT-F-001-task-complexity.md"
+  source_file: "knowledge/factors/WHAT-F-001-task-complexity.md"
   status: draft
 
 - id: WHAT-F-002
@@ -299,7 +299,7 @@
   dimension: WHAT
   type: ability
   response: alternative
-  source_file: "knowledge/01_Factors/WHAT-F-002-cognitive-load.md"
+  source_file: "knowledge/factors/WHAT-F-002-cognitive-load.md"
   status: draft
 
 - id: WHAT-F-003
@@ -309,7 +309,7 @@
   dimension: WHAT
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHAT-F-003-fault-tolerance.md"
+  source_file: "knowledge/factors/WHAT-F-003-fault-tolerance.md"
   status: draft
 
 - id: WHAT-F-004
@@ -319,7 +319,7 @@
   dimension: WHAT
   type: constraint
   response: both
-  source_file: "knowledge/01_Factors/WHAT-F-004-task-persistence.md"
+  source_file: "knowledge/factors/WHAT-F-004-task-persistence.md"
   status: draft
 
 - id: WHAT-F-005
@@ -329,7 +329,7 @@
   dimension: WHAT
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHAT-F-005-task-collaboration.md"
+  source_file: "knowledge/factors/WHAT-F-005-task-collaboration.md"
   status: draft
 
 - id: WHAT-F-006
@@ -339,7 +339,7 @@
   dimension: WHAT
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHAT-F-006-task-interruption-tolerance.md"
+  source_file: "knowledge/factors/WHAT-F-006-task-interruption-tolerance.md"
   status: draft
 
 # === WHICH 偏好维度 (9) ===
@@ -350,7 +350,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-001-information-density-preference.md"
+  source_file: "knowledge/factors/WHICH-F-001-information-density-preference.md"
   status: draft
 
 - id: WHICH-F-002
@@ -360,7 +360,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-002-exploration-depth-preference.md"
+  source_file: "knowledge/factors/WHICH-F-002-exploration-depth-preference.md"
   status: draft
 
 - id: WHICH-F-003
@@ -370,7 +370,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-003-control-preference.md"
+  source_file: "knowledge/factors/WHICH-F-003-control-preference.md"
   status: draft
 
 - id: WHICH-F-004
@@ -380,7 +380,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-004-social-visibility-preference.md"
+  source_file: "knowledge/factors/WHICH-F-004-social-visibility-preference.md"
   status: draft
 
 - id: WHICH-F-005
@@ -390,7 +390,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-005-aesthetic-style-preference.md"
+  source_file: "knowledge/factors/WHICH-F-005-aesthetic-style-preference.md"
   status: draft
 
 - id: WHICH-F-006
@@ -400,7 +400,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-006-input-method-preference.md"
+  source_file: "knowledge/factors/WHICH-F-006-input-method-preference.md"
   status: draft
 
 - id: WHICH-F-007
@@ -410,7 +410,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-007-feedback-preference.md"
+  source_file: "knowledge/factors/WHICH-F-007-feedback-preference.md"
   status: draft
 
 - id: WHICH-F-008
@@ -420,7 +420,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-008-interaction-mode-preference.md"
+  source_file: "knowledge/factors/WHICH-F-008-interaction-mode-preference.md"
   status: draft
 
 - id: WHICH-F-009
@@ -430,7 +430,7 @@
   dimension: WHICH
   type: preference
   response: choice-space
-  source_file: "knowledge/01_Factors/WHICH-F-009-notification-preference.md"
+  source_file: "knowledge/factors/WHICH-F-009-notification-preference.md"
   status: draft
 
 # === WHY 商业维度 (5) ===
@@ -441,7 +441,7 @@
   dimension: WHY
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/WHY-F-001-cost-constraint.md"
+  source_file: "knowledge/factors/WHY-F-001-cost-constraint.md"
   status: draft
 
 - id: WHY-F-002
@@ -451,7 +451,7 @@
   dimension: WHY
   type: constraint
   response: both
-  source_file: "knowledge/01_Factors/WHY-F-002-market-positioning.md"
+  source_file: "knowledge/factors/WHY-F-002-market-positioning.md"
   status: draft
 
 - id: WHY-F-003
@@ -461,7 +461,7 @@
   dimension: WHY
   type: constraint
   response: both
-  source_file: "knowledge/01_Factors/WHY-F-003-business-model.md"
+  source_file: "knowledge/factors/WHY-F-003-business-model.md"
   status: draft
 
 - id: WHY-F-004
@@ -471,7 +471,7 @@
   dimension: WHY
   type: constraint
   response: both
-  source_file: "knowledge/01_Factors/WHY-F-004-sustainability-goals.md"
+  source_file: "knowledge/factors/WHY-F-004-sustainability-goals.md"
   status: draft
 
 - id: WHY-F-005
@@ -481,7 +481,7 @@
   dimension: WHY
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHY-F-005-stakeholder-impact.md"
+  source_file: "knowledge/factors/WHY-F-005-stakeholder-impact.md"
   status: draft
 
 # === HOW 技术维度 (7) ===
@@ -492,7 +492,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-001-network-conditions.md"
+  source_file: "knowledge/factors/HOW-F-001-network-conditions.md"
   status: draft
 
 - id: HOW-F-002
@@ -502,7 +502,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-002-device-capability.md"
+  source_file: "knowledge/factors/HOW-F-002-device-capability.md"
   status: draft
 
 - id: HOW-F-003
@@ -512,7 +512,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-003-power-battery-life.md"
+  source_file: "knowledge/factors/HOW-F-003-power-battery-life.md"
   status: draft
 
 - id: HOW-F-004
@@ -522,7 +522,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-004-compatibility-requirements.md"
+  source_file: "knowledge/factors/HOW-F-004-compatibility-requirements.md"
   status: draft
 
 - id: HOW-F-005
@@ -532,7 +532,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-005-technical-environment.md"
+  source_file: "knowledge/factors/HOW-F-005-technical-environment.md"
   status: draft
 
 - id: HOW-F-006
@@ -542,7 +542,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-006-assistive-tech-compatibility.md"
+  source_file: "knowledge/factors/HOW-F-006-assistive-tech-compatibility.md"
   status: draft
 
 - id: HOW-F-007
@@ -552,7 +552,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-007-input-output-capability.md"
+  source_file: "knowledge/factors/HOW-F-007-input-output-capability.md"
   status: draft
 
 # === RUL 合规基线层 (7) —— 从 ENVIRONMENT 迁入，type=baseline ===
@@ -563,7 +563,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-001-accessibility-compliance.md"
+  source_file: "knowledge/factors/RUL-001-accessibility-compliance.md"
   status: draft
 
 - id: RUL-002
@@ -573,7 +573,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-002-data-privacy-compliance.md"
+  source_file: "knowledge/factors/RUL-002-data-privacy-compliance.md"
   status: draft
 
 - id: RUL-003
@@ -583,7 +583,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-003-safety-certification.md"
+  source_file: "knowledge/factors/RUL-003-safety-certification.md"
   status: draft
 
 - id: RUL-004
@@ -593,7 +593,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-004-ip-compliance.md"
+  source_file: "knowledge/factors/RUL-004-ip-compliance.md"
   status: draft
 
 - id: RUL-005
@@ -603,7 +603,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-005-ethics-review.md"
+  source_file: "knowledge/factors/RUL-005-ethics-review.md"
   status: draft
 
 - id: RUL-006
@@ -613,7 +613,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-006-industry-standards.md"
+  source_file: "knowledge/factors/RUL-006-industry-standards.md"
   status: draft
 
 - id: RUL-007
@@ -623,7 +623,7 @@
   dimension: RUL
   type: baseline
   response: alternative
-  source_file: "knowledge/01_Factors/RUL-007-policies-regulations.md"
+  source_file: "knowledge/factors/RUL-007-policies-regulations.md"
   status: deprecated  # B1 裁决：与单行合规卡语义重复，墓碑化
   merged_into: [RUL-001, RUL-002, RUL-003, RUL-004, RUL-005, RUL-006]
 
@@ -635,7 +635,7 @@
   dimension: WHO
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHO-F-015-gender-expression.md"
+  source_file: "knowledge/factors/WHO-F-015-gender-expression.md"
   status: draft
   evidence_base: "UD7 补充原则 P10; ICF 个人因素"
   gap_ref: GAP-1
@@ -647,7 +647,7 @@
   dimension: WHERE
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-008-shared-public-use.md"
+  source_file: "knowledge/factors/WHERE-F-008-shared-public-use.md"
   status: draft
   evidence_base: "UD7 补充原则 P8; ICF d7/d9"
   gap_ref: GAP-2
@@ -659,7 +659,7 @@
   dimension: WHERE
   type: context
   response: both
-  source_file: "knowledge/01_Factors/WHERE-F-009-assisted-use-context.md"
+  source_file: "knowledge/factors/WHERE-F-009-assisted-use-context.md"
   status: draft
   evidence_base: "ICF e3 支持与关系"
   gap_ref: GAP-5
@@ -671,7 +671,7 @@
   dimension: HOW
   type: constraint
   response: alternative
-  source_file: "knowledge/01_Factors/HOW-F-008-authentication-burden.md"
+  source_file: "knowledge/factors/HOW-F-008-authentication-burden.md"
   status: draft
   evidence_base: "WCAG 2.2 SC 3.3.8 (A级证据); ICF d1"
   gap_ref: GAP-3

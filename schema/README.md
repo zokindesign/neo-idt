@@ -6,11 +6,11 @@
 
 | 文件 | 说明 | 校验对象 |
 |------|------|----------|
-| `factor.schema.json` | 因素卡片 Schema | `knowledge/01_Factors/*.md`、`02_因素分类/**/*.md`（迁移前） |
+| `factor.schema.json` | 因素卡片 Schema | `knowledge/factors/*.md`、`02_因素分类/**/*.md`（迁移前） |
 | `rule.schema.json` | 规则注册表 Schema | `registry/rules.yaml` |
 | `metric.schema.json` | 指标卡片 Schema | `registry/metrics.yaml`、`03_量化指标/metrics/*.md` |
-| `guide.schema.json` | 设计指南 Schema | `knowledge/04_Guides/*.md` |
-| `standard.schema.json` | 标准引用 Schema | `registry/standards.yaml`、`knowledge/02_Standards/*.md` |
+| `guide.schema.json` | 设计指南 Schema | `knowledge/guides/*.md` |
+| `standard.schema.json` | 标准引用 Schema | `registry/standards.yaml`、`knowledge/standards/*.md` |
 | `validate.py` | 统一校验脚本 | 所有上述文件 |
 
 ## 依赖安装

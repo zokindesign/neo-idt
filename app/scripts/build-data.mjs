@@ -4,7 +4,7 @@
 // 产物：app/public/data/data-pack-<hash>.json（SPA 版本化拉取）
 // N+1-①：因素改为「注册表薄字段 + 卡片厚字段」合并构建，指南/案例全量入包
 //        （evidence/weights/refs/guides/metrics 界面可见的前提）
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { load } from 'js-yaml';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +13,7 @@ import { dirname, join, resolve } from 'node:path';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..', '..');              // repo root
 const REG = join(ROOT, 'registry');
-const VAULT = join(ROOT, 'knowledge', 'obsidian_vault');
+const VAULT = join(ROOT, 'knowledge');
 const OUT_DIR = join(__dirname, '..', 'public', 'data');
 mkdirSync(OUT_DIR, { recursive: true });
 
@@ -159,8 +159,8 @@ const standardsIndex = standards.map(s => withI18n('standards', s.id, {
 // 注册表是 id/name/dimension/type/response/status/slug 的权威源；
 // 卡片（生成视图）提供 evidence/weights/refs/guides/metrics/rules 等厚字段。
 const cardByFactor = {};
-for (const fname of readdirSync(join(VAULT, '01_Factors')).filter(x => x.endsWith('.md'))) {
-  const fm = readFrontMatter(join(VAULT, '01_Factors', fname));
+for (const fname of readdirSync(join(VAULT, 'factors')).filter(x => x.endsWith('.md'))) {
+  const fm = readFrontMatter(join(VAULT, 'factors', fname));
   if (fm?.id) cardByFactor[fm.id] = fm;
 }
 // id 集合必须一致——不一致说明生成链路漂移，构建期立即报错而非静默缺字段
@@ -174,13 +174,17 @@ if (regOnly.length || cardOnly.length) {
 const factorsIndex = factors.map(f => withI18n('factors', f.id, {
   ...(cardByFactor[f.id] || {}),
   ...f,   // 注册表薄字段最后覆盖，保持权威
+  // P0-1：source_file 只留文件名——包随仓分发，目录路径是各仓各自的布局
+  //（内部 knowledge/… vs 公开 knowledge/…），带路径会令包内容随仓漂移、哈希不稳定；
+  // 消费方（ProvenancePanel）本就只显示文件名，路径仅作悬停提示
+  source_file: (f.source_file || '').split(/[\\/]/).pop(),
 }));
 
 // ---------- 6. 指南全量 + 案例摘要（N+1-①：卡片内容入包，界面可见） ----------
-const guides = readdirSync(join(VAULT, '04_Guides'))
+const guides = readdirSync(join(VAULT, 'guides'))
   .filter(x => x.endsWith('.md'))
   .sort()
-  .map(fname => readFrontMatter(join(VAULT, '04_Guides', fname)))
+  .map(fname => readFrontMatter(join(VAULT, 'guides', fname)))
   .filter(fm => fm?.id)
   .map(fm => withI18n('guides', fm.id, {
     id: fm.id,
@@ -191,10 +195,10 @@ const guides = readdirSync(join(VAULT, '04_Guides'))
     anti_patterns: fm.anti_patterns || [],
   }));
 
-const cases = readdirSync(join(VAULT, '05_Cases'))
+const cases = readdirSync(join(VAULT, 'cases'))
   .filter(x => x.endsWith('.md'))
   .sort()
-  .map(fname => readFrontMatter(join(VAULT, '05_Cases', fname)))
+  .map(fname => readFrontMatter(join(VAULT, 'cases', fname)))
   .filter(fm => fm?.id)
   .map(fm => withI18n('cases', fm.id, {
     id: fm.id,
@@ -262,8 +266,12 @@ const pack = {
 };
 
 // ---------- 8. 内容 hash + 写入 ----------
+// P0-1：哈希只覆盖内容——generatedAt 是构建时刻元数据，入哈希会让同一内容
+// 每次重建产出不同文件名（实测 3adf/7b81 同内容异名），SPA 的 latest 比对与
+// 缓存判断全部失效。字段保留（审计报告元数据用），但不参与寻址。
+const { generatedAt: _gen, ...contentForHash } = pack;
 const json = JSON.stringify(pack, null, 2);
-const hash = createHash('sha256').update(json).digest('hex').slice(0, 12);
+const hash = createHash('sha256').update(JSON.stringify(contentForHash, null, 2)).digest('hex').slice(0, 12);
 const filename = `data-pack-${hash}.json`;
 const filepath = join(OUT_DIR, filename);
 writeFileSync(filepath, json, 'utf8');
@@ -275,4 +283,14 @@ console.log(`   产物路径: ${filepath}`);
 // ---------- 9. 同时写 latest 指针（SPA 启动时先拉 latest，比对 hash） ----------
 writeFileSync(join(OUT_DIR, 'data-pack-latest.json'), json, 'utf8');
 console.log(`   latest 指针已更新: data-pack-latest.json`);
+
+// ---------- 10. 清理旧哈希包（保留当前 hash 文件与 fc24 历史基线不入清理——
+//          只删「既非当前 hash 又非最新发布基线」的漂移产物） ----------
+for (const f of readdirSync(OUT_DIR)) {
+  if (f.startsWith('data-pack-') && f !== filename && f !== 'data-pack-latest.json'
+      && f !== 'data-pack-fc24b45bf1b8.json') {
+    rmSync(join(OUT_DIR, f));
+    console.log(`   已清理漂移产物: ${f}`);
+  }
+}
 

@@ -49,7 +49,7 @@ for e in freg:
 std_reg = yaml.safe_load(io.open(ROOT / "registry/standards.yaml", encoding="utf-8"))
 std_schema = json.loads((ROOT / "schema/standard.schema.json").read_text(encoding="utf-8"))
 
-FACT_DIR = ROOT / "knowledge/01_Factors"
+FACT_DIR = ROOT / "knowledge/factors"
 factor_stem = {}
 std_usage = {}
 for f in FACT_DIR.glob("*.md"):

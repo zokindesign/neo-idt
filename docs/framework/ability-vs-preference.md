@@ -5,7 +5,7 @@
 **版本**：v1.2
 **状态**：🟢 定稿
 **记录时间**：2026-10-07
-**关联文档**：`docs/framework/framework-v3.md`、`registry/rules.yaml`、`knowledge/01_Factors/`
+**关联文档**：`docs/framework/framework-v3.md`、`registry/rules.yaml`、`knowledge/factors/`
 
 ---
 

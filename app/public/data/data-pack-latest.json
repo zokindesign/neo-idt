@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "generatedAt": "2026-11-19T15:47:56.373Z",
+  "generatedAt": "2026-12-21T02:01:28.019Z",
   "factors": [
     {
       "abstract_dimensions": [],
@@ -46,7 +46,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-001-physical-ability.md",
+      "source_file": "WHO-F-001-physical-ability.md",
       "facets": [
         "FAC-WHO-F-001-01",
         "FAC-WHO-F-001-02",
@@ -102,7 +102,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-002-demographics.md",
+      "source_file": "WHO-F-002-demographics.md",
       "i18n": {
         "ja": {
           "name": "デモグラフィック",
@@ -158,7 +158,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-003-health-status.md",
+      "source_file": "WHO-F-003-health-status.md",
       "i18n": {
         "ja": {
           "name": "健康状態",
@@ -208,7 +208,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-004-learning-style.md",
+      "source_file": "WHO-F-004-learning-style.md",
       "i18n": {
         "ja": {
           "name": "学習スタイル",
@@ -259,7 +259,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-005-emotion-motivation.md",
+      "source_file": "WHO-F-005-emotion-motivation.md",
       "i18n": {
         "ja": {
           "name": "感情と動機づけ",
@@ -310,7 +310,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-006-sensory-preference.md",
+      "source_file": "WHO-F-006-sensory-preference.md",
       "i18n": {
         "ja": {
           "name": "感覚選好",
@@ -361,7 +361,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-007-technical-literacy.md",
+      "source_file": "WHO-F-007-technical-literacy.md",
       "i18n": {
         "ja": {
           "name": "テクノロジーリテラシー",
@@ -412,7 +412,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-008-cultural-background.md",
+      "source_file": "WHO-F-008-cultural-background.md",
       "i18n": {
         "ja": {
           "name": "文化的背景",
@@ -464,7 +464,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-009-neurodiversity.md",
+      "source_file": "WHO-F-009-neurodiversity.md",
       "i18n": {
         "ja": {
           "name": "ニューロダイバーシティ",
@@ -519,7 +519,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-010-cognitive-traits.md",
+      "source_file": "WHO-F-010-cognitive-traits.md",
       "i18n": {
         "ja": {
           "name": "認知特性",
@@ -571,7 +571,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-011-language.md",
+      "source_file": "WHO-F-011-language.md",
       "i18n": {
         "ja": {
           "name": "言語",
@@ -622,7 +622,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-012-literacy.md",
+      "source_file": "WHO-F-012-literacy.md",
       "i18n": {
         "ja": {
           "name": "リテラシー",
@@ -676,7 +676,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-013-body-size-ergonomics.md",
+      "source_file": "WHO-F-013-body-size-ergonomics.md",
       "i18n": {
         "ja": {
           "name": "身体寸法と人間工学",
@@ -728,7 +728,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-014-privacy-security-concerns.md",
+      "source_file": "WHO-F-014-privacy-security-concerns.md",
       "i18n": {
         "ja": {
           "name": "プライバシーとセキュリティへの懸念",
@@ -781,7 +781,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-001-physical-environment.md",
+      "source_file": "WHERE-F-001-physical-environment.md",
       "i18n": {
         "ja": {
           "name": "物理的環境",
@@ -834,7 +834,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-002-social-environment.md",
+      "source_file": "WHERE-F-002-social-environment.md",
       "i18n": {
         "ja": {
           "name": "社会的環境",
@@ -889,7 +889,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-003-spatial-accessibility.md",
+      "source_file": "WHERE-F-003-spatial-accessibility.md",
       "i18n": {
         "ja": {
           "name": "空間アクセシビリティ",
@@ -940,7 +940,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-004-resource-availability.md",
+      "source_file": "WHERE-F-004-resource-availability.md",
       "i18n": {
         "ja": {
           "name": "リソースの可用性",
@@ -991,7 +991,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-005-economic-environment.md",
+      "source_file": "WHERE-F-005-economic-environment.md",
       "i18n": {
         "ja": {
           "name": "経済的環境",
@@ -1042,7 +1042,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-006-emergency-response.md",
+      "source_file": "WHERE-F-006-emergency-response.md",
       "i18n": {
         "ja": {
           "name": "緊急時対応",
@@ -1092,7 +1092,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-007-usage-context.md",
+      "source_file": "WHERE-F-007-usage-context.md",
       "i18n": {
         "ja": {
           "name": "利用コンテキスト",
@@ -1142,7 +1142,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-001-usage-time-period.md",
+      "source_file": "WHEN-F-001-usage-time-period.md",
       "i18n": {
         "ja": {
           "name": "利用時間帯",
@@ -1192,7 +1192,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-002-usage-frequency.md",
+      "source_file": "WHEN-F-002-usage-frequency.md",
       "i18n": {
         "ja": {
           "name": "利用頻度",
@@ -1242,7 +1242,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-003-seasonality.md",
+      "source_file": "WHEN-F-003-seasonality.md",
       "i18n": {
         "ja": {
           "name": "季節性",
@@ -1295,7 +1295,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-004-time-pressure.md",
+      "source_file": "WHEN-F-004-time-pressure.md",
       "i18n": {
         "ja": {
           "name": "時間的プレッシャー",
@@ -1345,7 +1345,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-005-time-availability.md",
+      "source_file": "WHEN-F-005-time-availability.md",
       "i18n": {
         "ja": {
           "name": "時間の可用性",
@@ -1398,7 +1398,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHEN-F-006-fatigue-level.md",
+      "source_file": "WHEN-F-006-fatigue-level.md",
       "i18n": {
         "ja": {
           "name": "疲労度",
@@ -1449,7 +1449,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-001-task-complexity.md",
+      "source_file": "WHAT-F-001-task-complexity.md",
       "i18n": {
         "ja": {
           "name": "タスクの複雑さ",
@@ -1504,7 +1504,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-002-cognitive-load.md",
+      "source_file": "WHAT-F-002-cognitive-load.md",
       "i18n": {
         "ja": {
           "name": "認知負荷",
@@ -1556,7 +1556,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-003-fault-tolerance.md",
+      "source_file": "WHAT-F-003-fault-tolerance.md",
       "i18n": {
         "ja": {
           "name": "フォールトトレランス要件",
@@ -1608,7 +1608,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-004-task-persistence.md",
+      "source_file": "WHAT-F-004-task-persistence.md",
       "i18n": {
         "ja": {
           "name": "タスク持続性要件",
@@ -1658,7 +1658,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-005-task-collaboration.md",
+      "source_file": "WHAT-F-005-task-collaboration.md",
       "i18n": {
         "ja": {
           "name": "タスク協調性",
@@ -1709,7 +1709,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHAT-F-006-task-interruption-tolerance.md",
+      "source_file": "WHAT-F-006-task-interruption-tolerance.md",
       "i18n": {
         "ja": {
           "name": "タスク中断耐性",
@@ -1760,7 +1760,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-001-information-density-preference.md",
+      "source_file": "WHICH-F-001-information-density-preference.md",
       "i18n": {
         "ja": {
           "name": "情報密度の選好",
@@ -1810,7 +1810,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-002-exploration-depth-preference.md",
+      "source_file": "WHICH-F-002-exploration-depth-preference.md",
       "i18n": {
         "ja": {
           "name": "探索深度の選好",
@@ -1864,7 +1864,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-003-control-preference.md",
+      "source_file": "WHICH-F-003-control-preference.md",
       "i18n": {
         "ja": {
           "name": "コントロール選好",
@@ -1915,7 +1915,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-004-social-visibility-preference.md",
+      "source_file": "WHICH-F-004-social-visibility-preference.md",
       "i18n": {
         "ja": {
           "name": "社会的可視性の選好",
@@ -1968,7 +1968,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-005-aesthetic-style-preference.md",
+      "source_file": "WHICH-F-005-aesthetic-style-preference.md",
       "i18n": {
         "ja": {
           "name": "美的スタイルの選好",
@@ -2019,7 +2019,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-006-input-method-preference.md",
+      "source_file": "WHICH-F-006-input-method-preference.md",
       "i18n": {
         "ja": {
           "name": "入力方式の選好",
@@ -2070,7 +2070,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-007-feedback-preference.md",
+      "source_file": "WHICH-F-007-feedback-preference.md",
       "i18n": {
         "ja": {
           "name": "フィードバック選好",
@@ -2122,7 +2122,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-008-interaction-mode-preference.md",
+      "source_file": "WHICH-F-008-interaction-mode-preference.md",
       "i18n": {
         "ja": {
           "name": "インタラクションモード選好",
@@ -2174,7 +2174,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHICH-F-009-notification-preference.md",
+      "source_file": "WHICH-F-009-notification-preference.md",
       "i18n": {
         "ja": {
           "name": "通知の選好",
@@ -2224,7 +2224,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHY-F-001-cost-constraint.md",
+      "source_file": "WHY-F-001-cost-constraint.md",
       "i18n": {
         "ja": {
           "name": "コスト制約",
@@ -2274,7 +2274,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHY-F-002-market-positioning.md",
+      "source_file": "WHY-F-002-market-positioning.md",
       "i18n": {
         "ja": {
           "name": "市場ポジショニング",
@@ -2324,7 +2324,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHY-F-003-business-model.md",
+      "source_file": "WHY-F-003-business-model.md",
       "i18n": {
         "ja": {
           "name": "ビジネスモデル",
@@ -2374,7 +2374,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHY-F-004-sustainability-goals.md",
+      "source_file": "WHY-F-004-sustainability-goals.md",
       "i18n": {
         "ja": {
           "name": "持続可能性と環境目標",
@@ -2424,7 +2424,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHY-F-005-stakeholder-impact.md",
+      "source_file": "WHY-F-005-stakeholder-impact.md",
       "i18n": {
         "ja": {
           "name": "ステークホルダーへの影響",
@@ -2475,7 +2475,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-001-network-conditions.md",
+      "source_file": "HOW-F-001-network-conditions.md",
       "i18n": {
         "ja": {
           "name": "ネットワーク条件",
@@ -2527,7 +2527,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-002-device-capability.md",
+      "source_file": "HOW-F-002-device-capability.md",
       "i18n": {
         "ja": {
           "name": "デバイス能力",
@@ -2577,7 +2577,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-003-power-battery-life.md",
+      "source_file": "HOW-F-003-power-battery-life.md",
       "i18n": {
         "ja": {
           "name": "電源とバッテリー持続時間",
@@ -2627,7 +2627,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-004-compatibility-requirements.md",
+      "source_file": "HOW-F-004-compatibility-requirements.md",
       "i18n": {
         "ja": {
           "name": "互換性要件",
@@ -2677,7 +2677,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-005-technical-environment.md",
+      "source_file": "HOW-F-005-technical-environment.md",
       "i18n": {
         "ja": {
           "name": "技術的環境",
@@ -2728,7 +2728,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-006-assistive-tech-compatibility.md",
+      "source_file": "HOW-F-006-assistive-tech-compatibility.md",
       "i18n": {
         "ja": {
           "name": "支援技術の互換性",
@@ -2779,7 +2779,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-007-input-output-capability.md",
+      "source_file": "HOW-F-007-input-output-capability.md",
       "i18n": {
         "ja": {
           "name": "入出力能力",
@@ -2831,7 +2831,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-001-accessibility-compliance.md",
+      "source_file": "RUL-001-accessibility-compliance.md",
       "i18n": {
         "ja": {
           "name": "アクセシビリティ法規のコンプライアンス",
@@ -2889,7 +2889,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-002-data-privacy-compliance.md",
+      "source_file": "RUL-002-data-privacy-compliance.md",
       "i18n": {
         "ja": {
           "name": "データプライバシーのコンプライアンス",
@@ -2940,7 +2940,7 @@
         "effort": "medium",
         "frequency": "high"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-003-safety-certification.md",
+      "source_file": "RUL-003-safety-certification.md",
       "i18n": {
         "ja": {
           "name": "安全認証要件",
@@ -2990,7 +2990,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-004-ip-compliance.md",
+      "source_file": "RUL-004-ip-compliance.md",
       "i18n": {
         "ja": {
           "name": "知的財産のコンプライアンス",
@@ -3041,7 +3041,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-005-ethics-review.md",
+      "source_file": "RUL-005-ethics-review.md",
       "i18n": {
         "ja": {
           "name": "倫理審査",
@@ -3091,7 +3091,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-006-industry-standards.md",
+      "source_file": "RUL-006-industry-standards.md",
       "i18n": {
         "ja": {
           "name": "業界固有の基準",
@@ -3135,7 +3135,7 @@
         "effort": "medium",
         "frequency": "medium"
       },
-      "source_file": "03_知识库/obsidian_vault/01_Factors/RUL-007-policies-regulations.md",
+      "source_file": "RUL-007-policies-regulations.md",
       "merged_into": [
         "RUL-001",
         "RUL-002",
@@ -3190,7 +3190,7 @@
       },
       "status": "draft",
       "version": "3.1",
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHO-F-015-gender-expression.md",
+      "source_file": "WHO-F-015-gender-expression.md",
       "evidence_base": "UD7 补充原则 P10; ICF 个人因素",
       "gap_ref": "GAP-1",
       "i18n": {
@@ -3238,7 +3238,7 @@
       },
       "status": "draft",
       "version": "3.1",
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-008-shared-public-use.md",
+      "source_file": "WHERE-F-008-shared-public-use.md",
       "evidence_base": "UD7 补充原则 P8; ICF d7/d9",
       "gap_ref": "GAP-2",
       "i18n": {
@@ -3288,7 +3288,7 @@
       },
       "status": "draft",
       "version": "3.1",
-      "source_file": "03_知识库/obsidian_vault/01_Factors/WHERE-F-009-assisted-use-context.md",
+      "source_file": "WHERE-F-009-assisted-use-context.md",
       "evidence_base": "ICF e3 支持与关系",
       "gap_ref": "GAP-5",
       "i18n": {
@@ -3338,7 +3338,7 @@
       },
       "status": "draft",
       "version": "3.1",
-      "source_file": "03_知识库/obsidian_vault/01_Factors/HOW-F-008-authentication-burden.md",
+      "source_file": "HOW-F-008-authentication-burden.md",
       "evidence_base": "WCAG 2.2 SC 3.3.8 (A级证据); ICF d1",
       "gap_ref": "GAP-3",
       "i18n": {
