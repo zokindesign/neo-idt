@@ -8,6 +8,7 @@
     "build": "vue-tsc -b && vite build",
     "build:wp": "node scripts/build-wp.mjs",
     "tauri": "tauri",
+    "test": "vitest run",
     "desktop": "tauri build",
     "desktop:dev": "tauri dev",
     "preview": "vite preview"
@@ -36,6 +37,7 @@
     "axe-core": "^4.14.0",
     "typescript": "~6.0.3",
     "vite": "^8.3.4",
+    "vitest": "^3.2.4",
     "vue-tsc": "^3.3.13"
   }
 }

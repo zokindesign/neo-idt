@@ -22,6 +22,11 @@ from pathlib import Path
 from typing import Dict, List, Tuple, Any
 import frontmatter
 
+try:
+    import jsonschema  # P0-4：缺失时给出可读报错，而非 UnboundLocalError 掩盖真因
+except ImportError:
+    jsonschema = None
+
 
 # ANSI color codes
 class Colors:
@@ -89,7 +94,9 @@ def validate_yaml_file(file_path: Path, schema: Dict, schema_name: str) -> Tuple
 
     # Validate each item against schema
     try:
-        import jsonschema
+        if jsonschema is None:
+            errors.append("jsonschema library not installed. Run: pip install jsonschema")
+            return False, errors
         for i, item in enumerate(items):
             try:
                 jsonschema.validate(instance=item, schema=schema)
@@ -202,6 +209,22 @@ def cross_registry_check(root: Path, verbose: bool = False) -> Tuple[bool, List[
             for fid in r.get(key) or []:
                 if fid not in factor_ids:
                     errors.append(f"rules.yaml: {r.get('id')} factor ref '{fid}' not in factors.yaml")
+
+    # 4b. source_file 存在性（P0-4，评估 #4 的核心盲区）：
+    #     注册表条目的 source_file 指向知识卡文件，路径为各仓各自的布局
+    #     （内部 knowledge/… vs 公开 knowledge/…），一律按「仓库根相对路径」解析——
+    #     因此本检查无需任何布局常量，在两个仓库中同样生效。失链即红。
+    for reg_name, reg in (('factors.yaml', factors_reg), ('metrics.yaml', metrics_reg),
+                          ('standards.yaml', standards_reg)):
+        for e in reg:
+            if not isinstance(e, dict):
+                continue
+            sf = e.get('source_file')
+            if not sf:
+                continue
+            target = root / str(sf).replace('/', os.sep)
+            if not target.is_file():
+                errors.append(f"{reg_name}: {e.get('id')} source_file '{sf}' 指向不存在的文件")
 
     # 5. Cases -> factors + guides -> cases
     cases_dir = root / 'knowledge' / 'cases'
@@ -355,3 +378,4 @@ def main():
 
 if __name__ == '__main__':
     sys.exit(main())
+

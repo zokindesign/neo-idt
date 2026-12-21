@@ -1,0 +1,14 @@
+version: 2
+# P0-3 供应链治理（评估 #27）：npm 依赖与 Actions 周更；npm audit 暂为告警（见 ci.yml 注释）
+updates:
+  - package-ecosystem: npm
+    directory: /app
+    schedule:
+      interval: weekly
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

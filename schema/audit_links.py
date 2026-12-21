@@ -13,11 +13,17 @@ stems = {}
 for f in VAULT.rglob("*.md"):
     stems[f.stem] = f.relative_to(VAULT)
 
-# 2. 扫描全部 [[...]] 链接
+# 2. 扫描全部 [[...]] 链接（模板文件豁免：占位符链接本就不解析——
+#    P0-4 前它们制造 3 个假断链，且本脚本恒 exit 0 使断链静默）
+def is_template(p: Path) -> bool:
+    return "TEMPLATE" in p.stem.upper() or any(seg.lower() in ("templates",) for seg in p.parts)
+
 link_re = re.compile(r"\[\[([^\]|#^]+)")
 bad = defaultdict(set)
 total = 0
 for f in VAULT.rglob("*.md"):
+    if is_template(f):
+        continue
     text = f.read_text(encoding="utf-8")
     for m in link_re.finditer(text):
         target = m.group(1).strip()
@@ -38,4 +44,8 @@ else:
 print("\n=== 案例卡文件名（检查 [:20] 截断） ===")
 for f in sorted((VAULT / "cases").glob("*.md")):
     print(f"  {f.name}")
+
+# P0-4：断链必须反映到退出码——此前恒 exit 0，断链静默通过 CI 门禁
+import sys
+sys.exit(1 if bad else 0)
 

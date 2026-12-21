@@ -52,27 +52,30 @@ function evaluateExpression(expr: string, profile: Profile): boolean {
   function peek(): string { return tokens[pos] as any }
   function consume(): string { return tokens[pos++] as any }
 
-  function parseOr(): boolean {
+  // P0-2 修复：parseOr/parseAnd 返回原始值（Token）而非布尔——此前括号组经
+  // parsePrimary('(') → parseOr() 被强制布尔化，`(2+3)*2` 实际算成 `true*2=2`
+  //（真 bug，测试 ruleEngine.test.ts 乘除链用例钉死）。真值语义在顶层收口。
+  function parseOr(): Token {
     let left = parseAnd()
     while (peek() === '||') {
       consume()
       const right = parseAnd()
-      left = left || right
+      left = (left as any) || (right as any)
     }
     return left
   }
 
-  function parseAnd(): boolean {
-    let left = parseComparison()
+  function parseAnd(): Token {
+    let left = parseComparison() as any
     while (peek() === '&&') {
       consume()
-      const right = parseComparison()
+      const right = parseComparison() as any
       left = left && right
     }
     return left
   }
 
-  function parseComparison(): boolean {
+  function parseComparison(): Token {
     const left = parseAdditive()
     const op = peek()
     if (['==', '!=', '>', '<', '>=', '<=', 'contains', 'in'].includes(op)) {
@@ -90,7 +93,9 @@ function evaluateExpression(expr: string, profile: Profile): boolean {
         case 'in': return Array.isArray(r) ? r.includes(l) : false
       }
     }
-    return Boolean(left)
+    // P0-2：无比较符时返回原始值（不布尔化）——否则括号内裸算术经此处被强转，
+    // `(2+3)*2` 会算成 `true*2=2`。布尔化统一在 evaluateExpression 顶层收口。
+    return left
   }
 
   // 加减/乘除：规则条件需要算术（ACT-008 的 * 1.2）
@@ -170,7 +175,8 @@ function evaluateExpression(expr: string, profile: Profile): boolean {
     return cur
   }
 
-  return parseOr()
+  // 顶层收口为布尔（值语义保留到最后一刻）
+  return Boolean(parseOr())
 }
 
 // 供描述器 applies_when 复用同一求值器（条件语言单一来源）

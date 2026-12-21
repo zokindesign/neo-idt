@@ -1,0 +1,62 @@
+name: ci
+# P0-3/P0-4 四门禁：知识库校验（schema + 引用完整性 + source_file 存在性 + 链接审计 +
+# 校验器自检）→ 数据包可复现 → 类型构建 + 单元测试。
+# audit_links 已修复恒 exit 0 的历史缺陷：断链即红（模板占位符已白名单）。
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: 安装前端依赖
+        working-directory: app
+        run: npm ci
+
+      - name: 安装知识库校验依赖
+        run: pip install pyyaml python-frontmatter jsonschema
+
+      - name: 门禁 1 · 知识库校验（schema + 引用完整性 + source_file + 链接审计 + 自检）
+        run: |
+          python schema/validate.py
+          python schema/audit_links.py
+          python schema/selftest.py
+
+      - name: 门禁 2 · 数据包可复现（重建哈希必须命中 git 基线）
+        run: |
+          node app/scripts/build-data.mjs
+          H=$(node -e "const fs=require('fs');const j=JSON.parse(fs.readFileSync('app/public/data/data-pack-latest.json','utf8'));delete j.generatedAt;console.log(require('crypto').createHash('sha256').update(JSON.stringify(j,null,2)).digest('hex').slice(0,12))")
+          if git cat-file -e "HEAD:app/public/data/data-pack-$H.json"; then
+            echo "✓ 数据包与仓内基线一致: data-pack-$H"
+          else
+            echo "::error::数据包漂移：重建哈希 $H 不在 git 基线中（registry/知识卡改动后需重跑 build-data 并提交新包）"
+            exit 1
+          fi
+
+      - name: 门禁 3 · 类型检查 + 构建（vue-tsc）
+        working-directory: app
+        run: npm run build
+
+      - name: 门禁 4 · 单元测试（规则引擎/求值器/闭包/评分）
+        working-directory: app
+        run: npm test
+
+      - name: 供应链 · npm audit（暂为告警）
+        working-directory: app
+        run: npm audit --omit=dev
+        continue-on-error: true # 已知例外：vue-i18n 9→11 大版本升级（整改方案 P1-7b）落地后改为阻断
